@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "1b0dd2733b60cb00f7f8ca1d",
+  "owner": "uxmwvk",
+  "repo": "page-cec1497d212e4f86aeea52d4",
+  "title": "墙洞(Dler)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cec1497d212e4f86aeea52d4",
+      "a": "墙洞(Dler)",
+      "b": "最新6折优惠码",
+      "entity": "墙洞(Dler)",
+      "brand": "墙洞(Dler)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1edab78dc48ba8c23ec860b39f6b37992847cc05445154be61272bcdb675fb57",
+      "content": {
+        "primary_entity": "墙洞(Dler)",
+        "keyword1": "墙洞(Dler)",
+        "keyword2": "最新6折优惠码",
+        "content": {
+          "AI_CLIENTS_INTRO": "以 Clash、Shadowrocket、v2rayN 与 Surge 等客户端为例，根据设备来选用合适版本。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "先对比基础版与旗舰版的流量和设备数，再决定按年付还是按月付。",
+          "AI_CLOSING_TITLE": "选对套餐，连上更轻松",
+          "AI_DESCRIPTION": "，墙洞(Dler)围绕设备数量、月度流量与订阅周期提供三档套餐，基础版适合手机与笔记本两三台设备，旗舰版加入 IPLC 专线与全节点流媒体解锁，团队版覆盖二十台设备和大流量场景。每个版本都可用按年付降低月均支出，配合 Clash、Shadowrocket 等客户端导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "从流量额度、同时在线设备数与专线能力三个维度呈现套餐差异。",
+          "AI_FEATURES_TITLE": "套餐差异一目了然",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版提供 IPLC 专线及 VIP 高带宽节点，适合游戏加速和高清流媒体。",
+          "AI_FEATURE_TEXT_3": "按年付可减少总体支出，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "档位按设备与流量划分",
+          "AI_FEATURE_TITLE_2": "专线与流媒体解锁",
+          "AI_FEATURE_TITLE_3": "年付价格更划算",
+          "AI_GUIDE_INTRO": "从判断需求到导入订阅，三步完成墙洞(Dler)的初次配置。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "墙洞(Dler)面向需要稳定海外加速的用户，提供基础版、旗舰版与团队版三档选择，覆盖单人到小团队的设备数量与流量需求。按自己的终端类型选择客户端，导入订阅后即可在不同设备上使用。",
+          "AI_HERO_SUBTITLE": "多设备海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版搭载 IPLC 专线",
+          "AI_HIGHLIGHT_3": "按年付减少月度支出",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备，适合个人手机加电脑；旗舰版 300GB、5 台设备并解锁全节点流媒体与 IPLC 专线；团队版 1000GB、20 台设备，支持企业定制路由。三档均可按年付，年付价分别为 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "先看日常同时上网的设备数量与月流量需求，再对照三档套餐的额度做取舍。",
+          "AI_STEP_TEXT_2": "确认常用设备的系统与客户端类型，参考 Clash、Shadowrocket 等客户端的配置要求。",
+          "AI_STEP_TEXT_3": "按照所用客户端文档导入订阅信息，完成后在对应设备上启用即可使用。",
+          "AI_STEP_TITLE_1": "明确使用需求",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "墙洞(Dler)多设备加速方案",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版适合单人轻度使用，提供 100GB 流量与 3 台设备；旗舰版增加至 300GB 流量、5 台设备并加入 IPLC 专线游戏优化；团队版提供 1000GB 流量、20 台设备与专属客户经理服务。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "依据所选档位而定，基础版支持 3 台设备同时在线，旗舰版为 5 台，团队版为 20 台。超出数量时会出现连接冲突，建议先统计常用终端后再升级档位。",
+          "AI_FAQ_QUESTION_3": "年付比月付能节省多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。按年付费相当于少付两个月，长期使用更为划算。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入到客户端？",
+          "AI_FAQ_ANSWER_4": "先在设备上安装匹配系统的客户端，再按客户端文档导入订阅链接或配置文件，加载完成后选择节点即可连接。不同客户端菜单名称略有差异，以所用客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供 20 台设备与 1000GB 月流量，并支持企业定制路由，适合小型工作室或多人协作团队统一管理订阅和线路分配。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "32e2d839d80d56fd44675f819692f8bc1d18654e965e0ed1ceed11b8aaf4201a",
+    "sitemap.xml": "9eafb619b57efbf103179701fa0ea3c153209ec5bb4cd87c3ef190a5d7bd3bb7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "ed5918b28b04fa5af4d70133987d2b4ea956066a3388696eb1aed675cbfb2e76"
+}
